@@ -1,0 +1,121 @@
+Shopify Influencers (Bulk Discount)
+We're building a SaaS platform called Shopify Influencers that helps businesses manage bulk discount programs for influencers and partners.
+This is a complete web application where users can sign up, create their own account, and access a personalized dashboard. Each business gets their own secure space where they can manage their discount programs, track activity, and view analytics specific to their account.
+The platform starts with a solid foundation - users can register with their email, verify their account, log in securely, and manage their profile. If they forget their password, there's a complete recovery system. Everything is built with security in mind, so each business's data is completely private and isolated from other users.
+Right now, we're focusing on building the core platform infrastructure - the authentication system, user dashboards, profile management, and account settings. Users will see a personalized experience when they log in, with their recent activity, notifications, and relevant information displayed in an easy-to-navigate interface.
+The actual Shopify integration for managing influencer discount codes and bulk discount programs will come later - for now, This lets us launch with a robust, secure platform that businesses can start using while we build out the Shopify-specific features.
+The platform is designed to grow - it has proper user roles (regular users and admins), comprehensive activity logging, and can handle many businesses using it simultaneously without any data mixing between accounts. Everything is built to be scalable, secure, and ready for real-world use.
+
+Build a next js website name will be shopify influencers(bulk discount) with the following requirements:
+
+---
+
+TECH STACK:
+- Frontend: Next.js (Vanilla JavaScript only)
+- Backend: Node.js + Express
+- Database: MySQL
+- Styling/UI: handled automatically by yourself
+- Authentication: Email & Password with JWT
+
+---
+
+SCOPE:
+
+- Ensure multi-tenant support; each user sees only their own data
+
+---
+
+AUTHENTICATION:
+- Signup with email & password
+- Generate a unique customer_id on signup
+- Email verification required
+- Login with JWT
+- Forgot Password page (email reset link)
+- Reset Password page (token must expire)
+- Logout and logout from all devices
+- Session expiration handling
+
+---
+
+SECURITY:
+- Hash passwords using bcrypt
+- Use JWT for authentication, refresh tokens
+- Protect all private routes
+- Secure cookies (httpOnly, sameSite)
+- Rate-limit login and forgot password endpoints
+- Validate all API inputs and prevent SQL injection
+- CSRF protection
+- Use environment variables for secrets
+- No sensitive data exposed on client
+
+---
+
+PAGES REQUIRED:
+Public: Landing/home page, Login, Signup, Forgot Password, Reset Password, Email Verification
+Protected: Dashboard(only if loged in), Profile, Settings, Shopify Integration (Coming Soon), Logout
+dashboard will be very advanced dashboard .
+
+---
+
+DASHBOARD:
+- Display user-specific data only
+- Recent activity, notifications
+- Pagination & filtering
+- Responsive on desktop & mobile
+-google analythis login and advanced analythics view
+
+---
+
+USER PROFILE:
+- View profile
+- Update name
+- Change password
+- Last login time
+- Account creation date
+
+---
+
+ACCESS CONTROL:
+- Role-based access control (RBAC)
+- Default role: user
+- Admin role exists
+- Enforce access at API level
+
+---
+
+DATABASE:
+- Tables: users, sessions/tokens, password_resets, roles, audit_logs
+- Use foreign keys
+- Normalize schema
+
+---
+
+LOGGING:
+- Login attempts
+- Password reset requests
+- Critical user actions
+- Store logs securely
+
+---
+
+PERFORMANCE & STABILITY:
+- Pagination for large datasets
+- Optimize DB queries
+- Server-side rendering where appropriate
+- Avoid unnecessary re-renders
+
+---
+
+CONSTRAINTS:
+- No hardcoded secrets
+- No mock authentication
+- No skipping security features
+- Forgot Password must be implemented
+- Code must be production-ready
+
+---
+
+IMPORTANT:
+- Focus on **correctness, security, and scalability**
+- UI design sould be good
+- Shopify integration should be there as this is bulk discount 
